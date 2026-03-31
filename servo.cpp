@@ -6,7 +6,7 @@
 // including math
 #include<math.h>
 
-#define DHTPIN 2
+#define DHTPIN A2
 #define DHTTYPE DHT22
 DHT dht(DHTPIN, DHTTYPE);
 
