@@ -48,7 +48,9 @@ void loop()
 
   // Reading temperature or humidity takes about 250 milliseconds!
   float h = dht.readHumidity()/100;
-  float t = dht.readTemperature(); // Celsius
+  float t = dht.readTemperature();
+// Celsius
+  Serial.println(h);
   // intermediate dew point variables calculations.
   /* float a = log(h);
   float b = beta*t/(lambda + t);
